@@ -24,8 +24,8 @@
                 {
                     "type": "git",
                     "url": "https://codeberg.org/swsnr/turnon.git",
-                    "tag": "v2026.12",
-                    "commit": "9c16dd296916fffedec29d96f647c97c5484a725",
+                    "tag": "v2026.12.13",
+                    "commit": "72adf80d335c3c04f9b6aa017ee6f00130e6204e",
                     "x-checker-data": {
                         "type": "forgejo",
                         "instance": "https://codeberg.org",
